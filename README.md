@@ -140,7 +140,7 @@ Unified-Security-Platform/
 
 ```bash
 git clone https://github.com/luckysharma06/Unified-Security-Platform.git
-cd Unified-Security-Platform
+cd Unified-Security-Platform-public
 ```
 
 ### 2. Create a virtual environment
